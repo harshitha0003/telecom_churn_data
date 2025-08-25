@@ -24,7 +24,7 @@ The Telecom Customer Churn dataset contains customer demographics, services, bil
 | `MonthlyCharges`   | Monthly billing amount                                                  |
 | `TotalCharges`     | Total amount charged                                                    |
 | `Churn`            | Target variable: whether the customer churned (Yes/No)                  |
-# From an analytical perspective, this dataset allows for:
+#### From an analytical perspective, this dataset allows for:
 
 * Exploratory Data Analysis (EDA): Understanding data distribution, correlations, and churn patterns.
 
